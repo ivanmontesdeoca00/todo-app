@@ -1,0 +1,20 @@
+{
+  "title": "Lista de Tareas",
+  "addTask": "Agregar Tarea",
+  "search": "Buscar tareas...",
+  "all": "Todas",
+  "pending": "Pendientes",
+  "completed": "Completadas",
+  "edit": "Editar",
+  "save": "Guardar",
+  "cancel": "Cancelar",
+  "delete": "Eliminar",
+  "noTasks": "No hay tareas aún.",
+  "pendingTasks": "tareas pendientes",
+  "low": "Baja (Verde)",
+  "medium": "Media (Naranja)",
+  "high": "Alta (Rojo)",
+  "lightMode": "☀️ Claro",
+  "darkMode": "🌙 Oscuro",
+  "language": "Idioma"
+}

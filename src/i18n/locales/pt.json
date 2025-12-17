@@ -1,0 +1,20 @@
+{
+  "title": "Lista de Tarefas",
+  "addTask": "Adicionar Tarefa",
+  "search": "Buscar tarefas...",
+  "all": "Todas",
+  "pending": "Pendentes",
+  "completed": "Concluídas",
+  "edit": "Editar",
+  "save": "Salvar",
+  "cancel": "Cancelar",
+  "delete": "Excluir",
+  "noTasks": "Nenhuma tarefa ainda.",
+  "pendingTasks": "tarefas pendentes",
+  "low": "Baixa (Verde)",
+  "medium": "Média (Laranja)",
+  "high": "Alta (Vermelha)",
+  "lightMode": "☀️ Claro",
+  "darkMode": "🌙 Escuro",
+  "language": "Idioma"
+}

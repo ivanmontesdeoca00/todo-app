@@ -1,0 +1,20 @@
+{
+  "title": "To-Do List",
+  "addTask": "Add Task",
+  "search": "Search tasks...",
+  "all": "All",
+  "pending": "Pending",
+  "completed": "Completed",
+  "edit": "Edit",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "noTasks": "No tasks yet.",
+  "pendingTasks": "pending tasks",
+  "low": "Low (Green)",
+  "medium": "Medium (Orange)",
+  "high": "High (Red)",
+  "lightMode": "☀️ Light",
+  "darkMode": "🌙 Dark",
+  "language": "Language"
+}
